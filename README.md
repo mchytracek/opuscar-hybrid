@@ -45,4 +45,6 @@ python3 tools/build.py kennung              # films/kennung/kennung.mp4
 Gesprochene Sätze und Assets werden nur neu erzeugt, wenn sich ihr Text, Prompt, Seed oder ein Vorgänger ändert.
 
 ## Lizenzen
-Opuscars Code steht unter MIT, seine Anleitungen und Stilbeschreibungen unter CC BY-NC 4.0 (nicht kommerziell). Deshalb liegt die Bibliothek nicht in diesem Repo. Vor kommerzieller Nutzung die Lizenz dort prüfen. Schriften in `templates/film/fonts/`: OFL. ElevenLabs: Aufnahmen aus dem kostenlosen Tarif sind nicht kommerziell nutzbar. Die Lizenzen der ComfyUI-Modelle gelten je Modell.
+Dieses Repo steht unter der [MIT-Lizenz](LICENSE). Ausgenommen sind Teile Dritter: die Schriften in `templates/film/fonts/` (OFL, Texte liegen daneben) und die Workflows in `comfy/workflows/`, die auf den offiziellen ComfyUI-Vorlagen beruhen und deren Bedingungen behalten.
+
+Opuscars Code steht unter MIT, seine Anleitungen und Stilbeschreibungen unter CC BY-NC 4.0 (nicht kommerziell). Deshalb liegt die Bibliothek nicht in diesem Repo. Vor kommerzieller Nutzung die Lizenz dort prüfen. ElevenLabs: Aufnahmen aus dem kostenlosen Tarif sind nicht kommerziell nutzbar. Die Lizenzen der ComfyUI-Modelle gelten je Modell.
