@@ -1,0 +1,7 @@
+gen/
+voices/
+out/
+.work/
+events.json
+*.mp4
+*.srt

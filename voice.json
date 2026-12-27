@@ -1,0 +1,11 @@
+{
+  "default": "erzaehler",
+  "cast": { "erzaehler": { "id": "TUKJhQmz3RPYBNAgC5A1", "name": "German Narration" } },
+  "model": "eleven_multilingual_v2",
+  "language": "de",
+  "settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": true },
+  "seed": 2025,
+  "retries": 1,
+  "maxChars": 3000,
+  "lexicon": {}
+}

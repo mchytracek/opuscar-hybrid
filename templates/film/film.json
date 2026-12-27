@@ -1,0 +1,17 @@
+{
+  "title": "Kennung",
+  "slug": "kennung",
+  "language": "de",
+  "fps": 24,
+  "size": [1920, 1080],
+  "style": "druckkollage",
+  "look": "Vintage mid-century offset print illustration, bold simplified shapes, strong light and shadow, limited palette of deep navy, brick red and warm cream, slightly coarse ink texture",
+  "voice": {},
+  "assets": {
+    "kueste": { "kind": "plate", "aspect": "16:9", "seed": 11, "prompt": "Wide night view of a rugged rocky coastline seen from the open sea, low dark cliffs, calm water with faint reflections, large empty starry sky in the upper half, no lighthouse, no buildings" },
+    "turm": { "kind": "figure", "aspect": "3:4", "seed": 21, "prompt": "A tall slender lighthouse with broad red and white horizontal bands, a glazed lantern room with a dome on top, standing on a small rock, seen straight from the front" },
+    "matrose": { "kind": "figure", "aspect": "3:4", "seed": 31, "prompt": "An old sailor with a white beard, a knitted cap and a heavy navy pea coat, holding a round brass pocket watch up in one hand and looking at it closely, three-quarter view, from the hips up" },
+    "see": { "kind": "plate", "aspect": "16:9", "seed": 41, "prompt": "Dark rolling ocean swell at night seen from the deck of a small ship, white foam crests, low horizon, a tiny point of light far away on the horizon" },
+    "wellen": { "kind": "clip", "from": "see", "seconds": 7, "seed": 42, "motion": "The dark ocean swell rolls slowly toward the camera, foam crests rise and fall, the camera sways gently like on a ship's deck, the tiny light on the horizon stays in place" }
+  }
+}
