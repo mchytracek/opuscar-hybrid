@@ -1,5 +1,7 @@
 # Opuscar Hybrid
 
+> **Port von [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)**, gedacht für eine lokale ComfyUI-Umgebung. Unabhängiges Projekt, nicht vom Original-Team.
+
 Kurzfilme, bei denen Claude Regie führt: Schrift, Diagramme, Kamera und Schnitt entstehen als Code mit [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar), Bilder, Figuren, Clips und optional Musik im lokalen ComfyUI, alle Sprecher bei ElevenLabs.
 
 ## Einrichten (einmal)
