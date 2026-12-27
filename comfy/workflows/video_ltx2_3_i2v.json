@@ -3931,12 +3931,12 @@
             "widgets_values": [
               "scale longer dimension",
               1536,
-              "area"
+              "lanczos"
             ],
             "widgets_values_named": {
               "resize_type": "scale longer dimension",
               "resize_type.longer_size": 1536,
-              "scale_method": "area"
+              "scale_method": "lanczos"
             }
           }
         ],
